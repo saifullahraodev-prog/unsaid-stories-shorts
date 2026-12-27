@@ -1,0 +1,17 @@
+# media stays on the PC (too big for GitHub, and includes licensed music)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+# misc
+*.tmp
+Thumbs.db
+desktop.ini
+.env
+*.raw

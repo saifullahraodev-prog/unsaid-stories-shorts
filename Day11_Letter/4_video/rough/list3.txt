@@ -1,0 +1,8 @@
+file '1-hookB.mp4'
+file '2-letter2.mp4'
+file '3-lockin.mp4'
+file '4-charge.mp4'
+file '5-grenade.mp4'
+file '6-assault.mp4'
+file '7-fakedeath.mp4'
+file '8-ending.mp4'
